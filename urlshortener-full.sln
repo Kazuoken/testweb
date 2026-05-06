@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "urlshortener", "urlshortener", "{CF196C0D-7740-D851-EC99-C5BA8E544656}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{28AA14C7-7314-201C-8B41-003B938ECD14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UrlShortener.API", "urlshortener\backend\UrlShortener.API\UrlShortener.API.csproj", "{2DCDA711-99BC-E83B-D0D0-446DECBAADC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2DCDA711-99BC-E83B-D0D0-446DECBAADC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DCDA711-99BC-E83B-D0D0-446DECBAADC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DCDA711-99BC-E83B-D0D0-446DECBAADC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DCDA711-99BC-E83B-D0D0-446DECBAADC4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{28AA14C7-7314-201C-8B41-003B938ECD14} = {CF196C0D-7740-D851-EC99-C5BA8E544656}
+		{2DCDA711-99BC-E83B-D0D0-446DECBAADC4} = {28AA14C7-7314-201C-8B41-003B938ECD14}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8829045-D3A8-40FA-A88A-25D6980DE903}
+	EndGlobalSection
+EndGlobal
